@@ -1,0 +1,13 @@
+feature,importance
+delay_qos,9739
+avg_bitrate,9506
+bitrate_per_throughput,8798
+throughput,8590
+eff_bitrate,7782
+bitrate_per_delay,7052
+jitter,6626
+loss_rate,5973
+bitrate_log,3042
+delay_log,3031
+jitter_log,2459
+packet_loss,881
